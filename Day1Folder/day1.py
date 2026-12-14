@@ -41,6 +41,7 @@ food = "Steak"
 
 print("My name is " + name + ".")
 print("My favourite food is " + food + ".")
+print("")
 
 ########################################################################
 # Task 6:
