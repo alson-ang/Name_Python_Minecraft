@@ -24,7 +24,7 @@ animal1 = "Sloth"
 animal2 = "Capybara"
 animal3 = "Cat"
 
-print(animal1)
+print(animal1, animal2, animal3)
 
 ########################################################################
 # Task 4:
