@@ -45,12 +45,10 @@
 
 ########################################################################
 # Task 6:
-def eat_bamboo():
-    print("I am a Panda.")
-    print("I like eating bamboo.")
+def self_intro():
+    print("M")
 
-eat_bamboo()
-eat_bamboo()
+
 ########################################################################
 # Task 7:
 
