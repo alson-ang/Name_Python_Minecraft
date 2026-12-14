@@ -36,16 +36,17 @@
 
 ########################################################################
 # Task 5:
-name = "Teacher Alson"
-food = "Steak"
+# name = "Teacher Alson"
+# food = "Steak"
 
-print("My name is " + name + ".")
-print("My favourite food is " + food + ".")
-print("Combine" + " different " + "words together.")
+# print("My name is " + name + ".")
+# print("My favourite food is " + food + ".")
+# print("Combine" + " different " + "words together.")
 
 ########################################################################
 # Task 6:
-
+def eat_bamboo():
+    print("")
 
 
 ########################################################################
