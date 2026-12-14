@@ -37,7 +37,7 @@
 ########################################################################
 # Task 5:
 name = "Teacher Alson"
-food = Steak
+food = "Steak"
 
 print("My name is " + name)
 print("My favourite food is " + food)
