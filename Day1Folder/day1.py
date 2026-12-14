@@ -58,5 +58,6 @@ def addition(num1, num2):
     print(num1 + num2)
 
 addition(5, 10)
+addition(6, 7)
 ########################################################################
 # Additional exercises:
