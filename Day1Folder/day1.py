@@ -14,6 +14,7 @@
 # Task 2:
 print("My name is Teacher Alson.")
 print("I am _ years old.")
+print("I attend Computhink Academy.")
 print("")
 
 
