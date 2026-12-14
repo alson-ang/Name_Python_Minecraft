@@ -59,6 +59,6 @@ def substraction(num1, num2):
 
 substraction(5, 10)
 substraction(6, 7)
-addition(60, 7)
+substraction(60, 7)
 ########################################################################
 # Additional exercises:
