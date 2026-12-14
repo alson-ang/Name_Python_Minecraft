@@ -49,7 +49,7 @@ def eat_bamboo():
     print("I am a Panda.")
     print("I like eating bamboo.")
 
-
+eat_bamboo()
 ########################################################################
 # Task 7:
 
