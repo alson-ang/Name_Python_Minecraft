@@ -23,6 +23,7 @@
 name = "Teacher Alson"
 age = 1000
 
+
 print(age)
 
 
