@@ -39,7 +39,7 @@
 name = "Teacher Alson"
 food = "Steak"
 
-print("")
+print("My name is " + name)
 
 ########################################################################
 # Task 6:
