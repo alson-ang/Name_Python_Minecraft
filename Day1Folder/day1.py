@@ -22,7 +22,7 @@
 # Task 3:
 name = "Teacher Alson"
 age = 1000
-
+job = "Teacher"
 
 print(age)
 
