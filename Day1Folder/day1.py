@@ -1,9 +1,9 @@
 # Write all your codes for Day 1 here.
 # COMMENT out the previous task before going on to the next task
-print("hello world!")
-print("My name is Teacher Alson.")
-print("Today, we will be learning about Python.")
-print("We will use Python in Minecraft.")
+#print("hello world!")
+#print("My name is Teacher Alson.")
+#print("Today, we will be learning about Python.")
+#print("We will use Python in Minecraft.")
 
 ########################################################################
 # Task 1:
