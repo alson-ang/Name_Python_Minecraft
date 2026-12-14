@@ -50,6 +50,7 @@ def eat_bamboo():
     print("I like eating bamboo.")
 
 eat_bamboo()
+eat_bamboo()
 ########################################################################
 # Task 7:
 
