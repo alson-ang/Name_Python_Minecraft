@@ -23,6 +23,7 @@
 name = "Teacher Alson"
 age = 1000
 inventory_slot_one = "Diamond Sword"
+inventory_slot_two = "Dirt"
 
 print(age)
 
