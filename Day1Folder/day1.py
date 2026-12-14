@@ -45,13 +45,13 @@
 
 ########################################################################
 # Task 6:
-def self_intro():
-    print("My name is Teacher Alson.")
-    print("I am 1000 years old.")
-    print("I attend Computhink Academy.")
-    print("If I had $2000, I would invest it.")
+# def self_intro():
+#     print("My name is Teacher Alson.")
+#     print("I am 1000 years old.")
+#     print("I attend Computhink Academy.")
+#     print("If I had $2000, I would invest it.")
 
-self_intro()
+# self_intro()
 ########################################################################
 # Task 7:
 
