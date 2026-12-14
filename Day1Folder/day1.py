@@ -54,11 +54,11 @@
 # self_intro()
 ########################################################################
 # Task 7:
-def addition(num1, num2):
-    print(num1 + num2)
+def substraction(num1, num2):
+    print(num1 - num2)
 
-addition(5, 10)
-addition(6, 7)
+substraction(5, 10)
+substraction(6, 7)
 addition(60, 7)
 ########################################################################
 # Additional exercises:
