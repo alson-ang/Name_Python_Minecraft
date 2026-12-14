@@ -20,13 +20,8 @@
 
 ########################################################################
 # Task 3:
-name = "Teacher Alson"
-age = 1000
-inventory_slot1 = "Diamond Sword"
-inventory_slot2 = "Dirt"
-inventory_slot3 = "Stone"
+animal
 
-print(age)
 
 
 ########################################################################
