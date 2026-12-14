@@ -2,6 +2,7 @@
 # COMMENT out the previous task before going on to the next task
 print("hello world!")
 print("My name is Teacher Alson.")
+print("M")
 
 ########################################################################
 # Task 1:
