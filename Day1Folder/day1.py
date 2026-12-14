@@ -59,5 +59,6 @@ def addition(num1, num2):
 
 addition(5, 10)
 addition(6, 7)
+addition(60, 7)
 ########################################################################
 # Additional exercises:
