@@ -41,7 +41,7 @@ food = "Steak"
 
 print("My name is " + name + ".")
 print("My favourite food is " + food + ".")
-print("")
+print("Combine " + " different " + "words together.")
 
 ########################################################################
 # Task 6:
