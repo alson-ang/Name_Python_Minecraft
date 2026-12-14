@@ -15,7 +15,7 @@
 print("My name is Teacher Alson.")
 print("I am _ years old.")
 print("I attend Computhink Academy.")
-print("")
+print("If I had $2000, I wou")
 
 
 ########################################################################
