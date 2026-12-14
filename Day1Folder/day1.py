@@ -51,7 +51,7 @@ def self_intro():
     print("I attend Computhink Academy.")
     print("If I had $2000, I would invest it.")
 
-
+self_intro()
 ########################################################################
 # Task 7:
 
