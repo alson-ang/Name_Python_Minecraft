@@ -47,9 +47,9 @@
 # Task 6:
 def self_intro():
     print("My name is Teacher Alson.")
-print("I am _ years old.")
-print("I attend Computhink Academy.")
-print("If I had $2000, I would invest it.")
+    print("I am _ years old.")
+    print("I attend Computhink Academy.")
+    print("If I had $2000, I would invest it.")
 
 
 ########################################################################
