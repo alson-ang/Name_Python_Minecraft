@@ -12,15 +12,15 @@
 ########################################################################
 # Task 2:
 
-name = "Teacher Alson"
+# name = "Teacher Alson"
 
-for letter in name:
-    print("Give me a " + letter + "!")
+# for letter in name:
+#     print("Give me a " + letter + "!")
 
-print()
-print("Who is the best?")
-print()
-print(name + "!!!")
+# print()
+# print("Who is the best?")
+# print()
+# print(name + "!!!")
 
 ########################################################################
 # Task 3:
