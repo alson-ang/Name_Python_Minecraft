@@ -17,8 +17,8 @@ name = "Teacher Alson"
 for letter in name:
     print(letter)
 
-
-print("Give me a " + "!")
+char = "T"
+print("Give me a " + char + "!")
 
 ########################################################################
 # Task 3:
