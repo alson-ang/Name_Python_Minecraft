@@ -17,6 +17,8 @@ name = "Teacher Alson"
 for letter in name:
     print(letter)
 
+p
+
 ########################################################################
 # Task 3:
 
