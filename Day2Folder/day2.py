@@ -15,7 +15,7 @@
 name = "Teacher Alson"
 
 for letter in name:
-    print(letter)
+    print("Give me a " + letter)
 
 char = "T"
 print("Give me a " + char + "!")
