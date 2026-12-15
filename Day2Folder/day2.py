@@ -45,3 +45,7 @@ for i in range(0, 10, 1):
 
 ########################################################################
 # Additional exercises:
+
+floor = input("Enter top floor: ")
+
+print(floor)
