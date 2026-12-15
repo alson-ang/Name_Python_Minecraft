@@ -5,12 +5,8 @@
 ########################################################################
 # Task 1:
 
-print("Welcome to day 2.")
-print("Welcome to day 2.")
-print("Welcome to day 2.")
-print("Welcome to day 2.")
-print("Welcome to day 2.")
-print("Welcome to day 2.")
+for i in range(100):
+    print("Welcome to day 2.")
 
 ########################################################################
 # Task 2:
