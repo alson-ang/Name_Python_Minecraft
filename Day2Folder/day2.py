@@ -15,7 +15,7 @@ print("End")
 name = "Teacher Alson"
 
 for letter in name:
-    
+    print(letter)
 
 
 ########################################################################
