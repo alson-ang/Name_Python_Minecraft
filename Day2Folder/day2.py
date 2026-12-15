@@ -48,6 +48,7 @@
 
 floor = input("Enter top floor: ")
 
+
 print(floor)
 
 for i in range(1, floor, 1):
