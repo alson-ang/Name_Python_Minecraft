@@ -47,7 +47,7 @@
 # Additional exercises:
 
 floor = input("Enter top floor: ")
-
+floor = int(floor)
 
 print(floor)
 
