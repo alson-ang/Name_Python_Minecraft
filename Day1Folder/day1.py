@@ -28,7 +28,7 @@ animal3 = "Cat"
 
 ########################################################################
 # Task 4:
-num1 = 30 # integer - w
+num1 = 30 # integer - whole numbers - no " "
 num2 = 50
 num3 = 80
 
