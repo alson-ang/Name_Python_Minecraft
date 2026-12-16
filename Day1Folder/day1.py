@@ -20,7 +20,7 @@
 
 ########################################################################
 # Task 3:
-animal1 = "Sloth"
+animal1 = "Sloth" # string - text " "
 animal2 = "Capybara"
 animal3 = "Cat"
 
@@ -28,9 +28,9 @@ animal3 = "Cat"
 
 ########################################################################
 # Task 4:
-# num1 = 30
-# num2 = 50
-# num3 = 80
+num1 = 30
+num2 = 50
+num3 = 80
 
 # print(num1 / num2 + num3 * num1)
 
