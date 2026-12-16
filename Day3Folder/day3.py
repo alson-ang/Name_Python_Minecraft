@@ -17,7 +17,7 @@
 number = input("Type in a number: ")
 print(int(number) + 1)
 number1 = 200
-
+print("My number is " + )
 
 ########################################################################
 # Task 3:
