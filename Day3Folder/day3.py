@@ -6,6 +6,8 @@
 # Task 1:
 
 name = input("What is your name? ")
+title = input("What is your name? ")
+name = input("What is your name? ")
 
 ########################################################################
 # Task 2:
