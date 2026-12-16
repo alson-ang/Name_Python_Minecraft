@@ -15,7 +15,7 @@
 # Task 2:
 
 number = input("Type in a number: ")
-print(intnumber + 1)
+print(int(number) + 1)
 
 ########################################################################
 # Task 3:
