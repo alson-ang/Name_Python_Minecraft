@@ -20,9 +20,9 @@
 
 ########################################################################
 # Task 3:
-# animal1 = "Sloth"
-# animal2 = "Capybara"
-# animal3 = "Cat"
+animal1 = "Sloth"
+animal2 = "Capybara"
+animal3 = "Cat"
 
 # print(animal1, animal2, animal3)
 
