@@ -23,7 +23,11 @@
 # animal1 = "Sloth" # string - text " "
 # animal2 = "Capybara"
 word = "100"
+word2 = "200"
 number = 100
+number2 = 200
+
+
 
 # print(animal1, animal2, animal3)
 
