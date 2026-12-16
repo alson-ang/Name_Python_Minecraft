@@ -27,7 +27,7 @@ word2 = "200"
 number = 100
 number2 = 200
 
-print(number + number2)
+print(number + word)
 
 # print(animal1, animal2, animal3)
 
