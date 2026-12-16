@@ -22,12 +22,12 @@
 # Task 3:
 # animal1 = "Sloth" # string - text " "
 # animal2 = "Capybara"
-word = "100"
-word2 = "200"
-number = 100
-number2 = 200
+# word = "100"
+# word2 = "200"
+# number = 100
+# number2 = 200
 
-print(number + word)
+# print(number + word)
 
 # print(animal1, animal2, animal3)
 
