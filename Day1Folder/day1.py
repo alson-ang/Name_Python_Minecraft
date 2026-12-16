@@ -20,10 +20,10 @@
 
 ########################################################################
 # Task 3:
-animal1 = "Sloth" # string - text " "
-animal2 = "Capybara"
-animal3 = "100"
-num3 = 100
+# animal1 = "Sloth" # string - text " "
+# animal2 = "Capybara"
+word = "100"
+number = 100
 
 # print(animal1, animal2, animal3)
 
