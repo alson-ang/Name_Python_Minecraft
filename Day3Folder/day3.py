@@ -14,7 +14,8 @@ print(title + " " + name + " commands the peasants to " + command + "!")
 ########################################################################
 # Task 2:
 
-number = input("Type in a number")
+number = input("Type in a number: ")
+print(number + 1)
 
 ########################################################################
 # Task 3:
