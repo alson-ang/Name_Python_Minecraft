@@ -29,9 +29,9 @@ num3 = 100
 
 ########################################################################
 # Task 4:
-num1 = 30 # integer - whole numbers - no " "
-num2 = 50
-num3 = 80
+# num1 = 30 # integer - whole numbers - no " "
+# num2 = 50
+# num3 = 80
 
 # print(num1 / num2 + num3 * num1)
 
@@ -55,11 +55,11 @@ num3 = 80
 # self_intro()
 ########################################################################
 # Task 7:
-def substraction(num1, num2):
-    print(num1 - num2)
+# def substraction(num1, num2):
+#     print(num1 - num2)
 
-substraction(5, 10)
-substraction(6, 7)
-substraction(60, 7)
+# substraction(5, 10)
+# substraction(6, 7)
+# substraction(60, 7)
 ########################################################################
 # Additional exercises:
