@@ -17,7 +17,7 @@
 name = input("Enter your name: ")
 num_pens = 50
 
-print(name + " bought " + num_pens + "pens.")
+print(name + " bought " + str(num_pens) + "pens.")
 
 ########################################################################
 # Task 3:
