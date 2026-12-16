@@ -16,6 +16,8 @@
 
 number = input("Type in a number: ")
 print(int(number) + 1)
+number1 = 200
+
 
 ########################################################################
 # Task 3:
