@@ -14,10 +14,10 @@
 ########################################################################
 # Task 2:
 
-name = input("Enter your name: ")
-num_pens = 50
+# name = input("Enter your name: ")
+# num_pens = 50
 
-print(name + " bought " + str(num_pens) + " pens.")
+# print(name + " bought " + str(num_pens) + " pens.")
 
 ########################################################################
 # Task 3:
@@ -51,3 +51,6 @@ print(name + " bought " + str(num_pens) + " pens.")
 
 ########################################################################
 # Additional exercises:
+
+for i in range(5):
+    
