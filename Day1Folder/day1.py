@@ -22,7 +22,7 @@
 # Task 3:
 animal1 = "Sloth" # string - text " "
 animal2 = "Capybara"
-animal3 = "Cat"
+animal3 = "100"
 
 # print(animal1, animal2, animal3)
 
